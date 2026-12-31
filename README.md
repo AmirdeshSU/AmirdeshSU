@@ -23,7 +23,7 @@ role      : Security Testing Engineer @ Secure Network Solutions (SNS) India
 location  : Chennai, India
 focus     : Security automation: tools that cut manual VAPT and SOC reporting
 edge      : Offensive testing with a defender's view from SOC operations
-learning  : OSCP, C3SA, AI/GenAI for Cybersecurity (IIT Roorkee)
+learning  : C3SA, AI/GenAI for Cybersecurity (IIT Roorkee)
 ```
 
 I automate the repetitive work in security: vulnerability reporting, alert triage, pentest checks and daily customer reports. The tools below are built from daily use on a real SOC and VA team.
@@ -31,6 +31,9 @@ I automate the repetitive work in security: vulnerability reporting, alert triag
 ---
 
 ## ⚡ Featured: Security Automation
+
+### 🎋 [Sudare](https://github.com/AmirdeshSU/sudare)
+Privacy-first, AI-assisted incident analysis: sensitive values are masked before logs reach an LLM, then restored in the report.
 
 ### 🤖 Groot — SOC Operations Platform *(private)*
 Role-based platform that runs a SOC's day-to-day workflow.
@@ -96,8 +99,7 @@ Deployed OpenAEV in Docker with IMAP and SMTP mail flow, built custom **Akira ra
 
 ## `> cat certs.txt`
 
-- 🎓 **CEH** — EC-Council
-- 🚧 **OSCP** — Offensive Security (in progress)
+- 🎓 **CEH** — EC-Council (July 2023 to July 2026)
 - 🚧 **C3SA** — CyberWarFare Labs (in progress)
 - 🚧 **PG Certificate in AI/GenAI for Cybersecurity** — IIT Roorkee CEC (ongoing)
 - 🎓 **B.Tech, Computer Science and Engineering** — SASTRA Deemed University
